@@ -1,0 +1,8 @@
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\bin\Debug\ClassGroupingApp.exe.config
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\bin\Debug\ClassGroupingApp.exe
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\bin\Debug\ClassGroupingApp.pdb
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\obj\Debug\ClassGroupingApp.csproj.AssemblyReference.cache
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\obj\Debug\ClassGroupingApp.csproj.CoreCompileInputs.cache
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\obj\Debug\ClassGroupingApp.exe
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\obj\Debug\ClassGroupingApp.pdb
+C:\Users\RanjitRangraoAswale\source\repos\ClassGroupingApp\obj\Debug\ClassGroupingApp.exe.config

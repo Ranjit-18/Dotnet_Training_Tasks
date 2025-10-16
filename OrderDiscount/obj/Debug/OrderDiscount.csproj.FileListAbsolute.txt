@@ -1,0 +1,7 @@
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\bin\Debug\OrderDiscount.exe.config
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\bin\Debug\OrderDiscount.exe
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\bin\Debug\OrderDiscount.pdb
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\obj\Debug\OrderDiscount.csproj.AssemblyReference.cache
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\obj\Debug\OrderDiscount.csproj.CoreCompileInputs.cache
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\obj\Debug\OrderDiscount.exe
+C:\Users\RanjitRangraoAswale\source\repos\OrderDiscount\obj\Debug\OrderDiscount.pdb
